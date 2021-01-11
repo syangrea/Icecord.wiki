@@ -1,6 +1,7 @@
 Welcome to the Icecord wiki!
 
 # Icecord Design Documents
+* [MVP List](https://github.com/syangrea/Icecord/wiki/MVP-List)
 
 
 
