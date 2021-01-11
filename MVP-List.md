@@ -1,0 +1,40 @@
+# MVP List
+
+Icecord, a Discord clone, is a chat application that allows users to create or join a server that others can join, chat, and build a community.
+
+## 1. Hosting on Heroku (01/19/2021)
+
+## 2. Account creation, login, and guest/demo login (01/20/2021, 2 days)
+* Users can create an account, log in and logout
+* Users can sign in as a guest to demo the application
+
+## 3. Servers (01/22/2021, 2 days)
+* Logged in users can create servers
+* Logged in users can join servers
+* Logged in users can go into a server they have joined to interact with channels and other users in server
+* Servers can have any number of users
+* Within a server, users can see a list of all users in that server
+* Each server has a thumbnail as the button to click to get into the server
+
+## 4. Channels within servers (01/26/2021, 2 days) 
+* Logged in users that are in a specified server can create channels within the server
+* A server can have any number of channels but will always begin with a "general" server
+* Within a server, users can see a list of all channels in that server
+* Can go into a channel to start chatting
+
+## 5. Live Chat (01/27/2021, 2 days)
+* Logged in users can chat with others in a channel
+* Messages sent within the current date shows time sent
+* Messages sent before the current date shows date sent.
+* Can scroll up to see old messages
+* Messages will show sender's name and profile picture 
+
+## 6. Direct Messaging via private servers (01/29/2021, 1 days)
+* Logged in users can privately chat with other users
+* All user's names and icons (ex. In  user list in servers) can be right clicked in which has a message option
+* Whenever you try to message someone by clicking the message button on right click, whether or not a message was ever sent, a private server is created
+* Whenever someone messages you, a private server is created
+* There is a "home" page that has a list of anyone you have ever opened a private server with
+* A private server doesn't have channels
+
+## 7. Production README (01/29/2021 0.5 days)
