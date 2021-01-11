@@ -15,7 +15,7 @@
 * user `has_many` channels (as creator)
 * user `has_many` servers (as creator)
 
-## `server`
+## `servers`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -30,7 +30,7 @@
 * server `belongs_to` a user (creator_id)
 * server `has_many` channels
 
-## `channel`
+## `channels`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -44,7 +44,7 @@
 * channel `belongs_to` a user (creator_id)
 * channel `belongs_to` a server (server_id)
 
-## `message`
+## `messages`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -57,7 +57,7 @@
 * message `belongs_to` user (author_id)
 * message `belongs_to` a channel (channel_id)
 
-#user_servers
+## `user_servers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
