@@ -31,7 +31,7 @@ Icecord, a Discord clone, is a chat application that allows users to create or j
 
 ## 6. Direct Messaging via private servers (01/29/2021, 1 days)
 * Logged in users can privately chat with other users
-* All user's names and icons (ex. In  user list in servers) can be right clicked in which has a message option
+* All user's names and icons (ex. In  user list in servers) can be right clicked that shows a dropdown which has a message option
 * Whenever you try to message someone by clicking the message button on right click, whether or not a message was ever sent, a private server is created
 * Whenever someone messages you, a private server is created
 * There is a "home" page that has a list of anyone you have ever opened a private server with
