@@ -15,6 +15,7 @@ Icecord, a Discord clone, is a chat application that allows users to create or j
 * Servers can have any number of users
 * Within a server, users can see a list of all users in that server
 * Each server has a thumbnail as the button to click to get into the server
+* Has a link that is unique to each server. Can send link to others so they can join.
 
 ## 4. Channels within servers (01/26/2021, 2 days) 
 * Logged in users that are in a specified server can create channels within the server
@@ -26,6 +27,7 @@ Icecord, a Discord clone, is a chat application that allows users to create or j
 * Logged in users can chat with others in a channel
 * Messages sent within the current date shows time sent
 * Messages sent before the current date shows date sent.
+* Should have a line divider for each day
 * Can scroll up to see old messages
 * Messages will show sender's name and profile picture 
 
@@ -36,5 +38,6 @@ Icecord, a Discord clone, is a chat application that allows users to create or j
 * Whenever someone messages you, a private server is created
 * There is a "home" page that has a list of anyone you have ever opened a private server with
 * A private server doesn't have channels
+* A private server is just a channel that on creation, adds both users (without have to pass a link) to the server
 
 ## 7. Production README (01/29/2021 0.5 days)
