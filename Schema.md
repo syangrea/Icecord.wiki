@@ -22,7 +22,7 @@
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
 | link        | string    | not null, unique, indexed |
-| private     | boolean   | not null                  |
+| direct_message     | boolean   | not null                  |
 | creator_id  | integer   | not null, foreign key, indexed|
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
