@@ -7,7 +7,7 @@
                 id: 2,
                 username: "ice1",
                 emailAddress: "iccy1"
-
+                 
             },
             10: {
                 id: 10,
@@ -20,13 +20,15 @@
                 id: 5,
                 name: "Super Smash",
                 link: "https://ssb.com",
-                private: false
+                direct_message: false,
+                creator_id : 2
             },
             22: {
                 id: 22,
                 name: "",
                 link: "",
-                private: true (for direct messaging)
+                direct_message: true (for direct messaging),
+                creator_id: 10
             }
         },
         channels: {
