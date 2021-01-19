@@ -13,6 +13,7 @@
     * `Modal` (to edit server name, owner)
         * `ModalScreen`
         * `EditServerForm`
+    * `UserPopup` (to initiate DM convo)
 * `/server/home/:serverId` (after logged in, where app lands)
     * `DirectConversationsList` (lists all private servers/direct messages user has
         * `DirectConversationsListItem`
