@@ -51,6 +51,7 @@
                 body: "Haha good game",
                 authorId: 2,
                 channelId: 100,
+                created_at: 2021-01-16 14:47:36.530916, 
                 updated_at: 2021-01-17 14:47:36.530916 
             },
             999: {
@@ -58,6 +59,7 @@
                 body: "Not today",
                 authorId: 10,
                 channelId: 100,
+                created_at: 2021-01-17 14:47:36.530916, 
                 updated_at: 2021-01-18 14:47:36.530916 
             }
         },
