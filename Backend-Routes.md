@@ -12,11 +12,17 @@
 ### `servers`
 * `GET /api/servers/:id` - returns a specific server, and all the channels inside it
 * `POST /api/servers` - create a new server
+* `PATCH /api/servers/:id` - edits server name and/or creator_id
+* `DELETE /api/servers/:id` - delete server
 ### `channels`
 * `GET /api/channels/:id` - returns a specific channel and all the messages in that channel
 * `POST /api/channels` - create a new channel
+* `PATCH /api/channels/:id` - edits channel name
+* `DELETE /api/channels/:id` - deletes channel
 ### `messages`
 * `POST /api/messages` - create a new message
+* `PATCH /api/messages/:id` - edits message
+* `DELETE /api/messages/:id` - deletes message
 ### `userServers`
 * `POST /api/userServers` - user joins a server
 * `DELETE /api/userServers` - user leaves a server
