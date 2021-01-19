@@ -33,7 +33,7 @@
     * `Modal` (to edit channel name)
         * `ModalScreen`
         * `EditChannelForm`
-* `/discover` (can discover new servers to join)
+* `/server/discover` (can discover new servers to join)
     * `CommunityList`
         * `CommunityListItem`
 
