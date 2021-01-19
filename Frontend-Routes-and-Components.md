@@ -37,5 +37,8 @@
     * `CommunityList`
         * `CommunityListItem`
 
-Notes: Form to create channel and server are just modal forms. Will not need route for it.
+Notes: 
+* Form to create channel and server are just modal forms. Will not need route for it.
+* Discover page will just have one or two demo servers to choose from
+
 
