@@ -13,7 +13,9 @@
     * `Modal` (to edit server name, owner)
         * `ModalScreen`
         * `EditServerForm`
-    * `UserPopup` (to initiate DM convo)
+    * `UserList`
+        * `UserListItem`
+        * `UserPopup` (to initiate DM convo)
 * `/server/home/:serverId` (after logged in, where app lands)
     * `DirectConversationsList` (lists all private servers/direct messages user has
         * `DirectConversationsListItem`
@@ -28,8 +30,7 @@
         * `Header`
         * `Message`
         * `MessageBox` (where to input new messages)
-    * `UserList`
-        * `UserListItem`
+  
     * `Modal` (to edit channel name)
         * `ModalScreen`
         * `EditChannelForm`
