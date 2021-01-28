@@ -51,7 +51,7 @@
 | id          | integer   | not null, primary key          |
 | body        | string    | not null                       |
 | channel_id  | integer   | not null, foreign key, indexed |
-| author_id   | integer   | not null, foreign key, indexed |
+| user_id   | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * message `belongs_to` user (author_id)
