@@ -16,7 +16,7 @@ Icecord, a Discord clone, is a chat application that allows users to create or j
 * Within a server, users can see a list of all users in that server
 * Each server has a thumbnail as the button to click to get into the server
 * Has a link that is unique to each server. Can send link to others so they can join.
-* Creator can edit server name, delete a server, or transfer server ownership to another member of the server
+* Creator can edit server name, or delete a server
 * There is a discover server page where users can just click on one and preview a server with a join server button at the top of the page
 
 ## 4. Channels within servers (01/26/2021, 2 days) 
